@@ -8,7 +8,14 @@
   if (menuButton && navigation) {
     const setMenuOpen = (open) => {
       menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      const menuLabels = {
+        'pt-br': ['Abrir menu', 'Fechar menu'],
+        pt: ['Abrir menu', 'Fechar menu'],
+        en: ['Open menu', 'Close menu'],
+        'zh-hans': ['打开菜单', '关闭菜单']
+      };
+      const labels = menuLabels[root.lang.toLowerCase()] || ['Abrir menú', 'Cerrar menú'];
+      menuButton.setAttribute('aria-label', labels[Number(open)]);
       navigation.classList.toggle('is-open', open);
     };
 

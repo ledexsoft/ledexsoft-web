@@ -574,6 +574,38 @@
   };
   Object.keys(navUiTranslations).forEach(function(locale){Object.assign(translations[locale],navUiTranslations[locale]);});
 
+  // Copy used by the localized public landing pages.
+  [
+    ["LedexSoft | Empresa cubana de software y aplicaciones", "LedexSoft | Cuban software and app company", "LedexSoft | Empresa cubana de software e aplicativos", "LedexSoft | 古巴软件和应用开发公司"],
+    ["Conoce LedexSoft, empresa cubana de software para el comercio local y el trabajo diario, y sus productos CumaShop, Pymepedia y Ledexia.", "Meet LedexSoft, a Cuban software company for local commerce and everyday work, and its products CumaShop, Pymepedia and Ledexia.", "Conheça a LedexSoft, empresa cubana de software para o comércio local e o dia a dia, e seus produtos CumaShop, Pymepedia e Ledexia.", "认识古巴软件公司 LedexSoft 及其为本地商业和日常工作打造的 CumaShop、Pymepedia 和 Ledexia。"],
+    ["Directorio de mipymes y otros actores económicos de Cuba.", "A directory of Cuban small businesses and other organizations.", "Diretório de micro, pequenas e médias empresas e outras organizações de Cuba.", "古巴中小微企业和其他经济主体名录。"],
+    ["La app en beta permite buscar por nombre, actividad y ubicación y consultar el catálogo sin conexión.", "In the beta app, search by name, activity and location or browse the catalog offline.", "No app em versão beta, busque por nome, atividade e localização e consulte o catálogo offline.", "在测试版应用中可按名称、行业和位置搜索，也可离线查阅目录。"],
+    ["Ver sectores en la web", "View sectors on the website", "Ver setores no site", "查看网站上的行业"],
+    ["Pymepedia | Directorio de mipymes en Cuba", "Pymepedia | Directory of small businesses in Cuba", "Pymepedia | Diretório de pequenas empresas em Cuba", "Pymepedia | 古巴中小微企业名录"],
+    ["Conoce Pymepedia, el directorio de mipymes y otros actores económicos de Cuba. Explora los sectores y solicita acceso a la app en beta desde OneBlink.", "Meet Pymepedia, a directory of Cuban small businesses and other organizations. Explore the sectors and request beta app access through OneBlink.", "Conheça a Pymepedia, diretório de micro, pequenas e médias empresas e outras organizações de Cuba. Explore os setores e solicite acesso à versão beta pelo OneBlink.", "了解古巴中小微企业及其他经济主体名录 Pymepedia。浏览行业并通过 OneBlink 申请使用测试版应用。"],
+    ["Directorio de mipymes en Cuba", "Directory of small businesses in Cuba", "Diretório de micro, pequenas e médias empresas em Cuba", "古巴中小微企业名录"],
+    ["Explora aquí los sectores de la economía cubana. Para buscar mipymes y otras entidades por nombre, actividad o ubicación, solicita acceso a la app en beta.", "Explore sectors of the Cuban economy here. Request beta app access to find small businesses and other organizations by name, activity or location.", "Explore aqui os setores da economia cubana. Para buscar empresas e outras organizações por nome, atividade ou localização, solicite acesso ao app em versão beta.", "在这里浏览古巴的经济行业。要按名称、行业或位置搜索企业及其他机构，请申请使用测试版应用。"],
+    ["Ver los sectores", "View sectors", "Ver os setores", "查看行业"],
+    ["Solicitar acceso a la beta", "Request beta access", "Solicitar acesso à versão beta", "申请测试权限"],
+    ["Funciones de la app en beta", "Beta app features", "Recursos do app em versão beta", "测试版应用功能"],
+    ["En la app: búsqueda por actividad", "In the app: search by activity", "No app: busca por atividade", "在应用内按行业搜索"],
+    ["En la app: consulta sin conexión", "In the app: browse offline", "No app: consulta offline", "在应用内离线查询"],
+    ["Conoce algunos de los sectores del directorio. Las fichas y los filtros están en la app.", "Discover some of the directory's sectors. Entries and filters are available in the app.", "Conheça alguns dos setores do diretório. As fichas e os filtros estão no app.", "了解名录涵盖的部分行业，详细条目和筛选功能在应用内提供。"],
+    ["Producción agrícola y ganadera.", "Farming and livestock production.", "Produção agrícola e pecuária.", "农业与畜牧业。"],
+    ["Negocios y servicios de alimentación.", "Food businesses and services.", "Empresas e serviços de alimentação.", "食品企业和服务。"],
+    ["Comercios y otros negocios locales.", "Shops and other local businesses.", "Comércios e outras empresas locais.", "店铺及其他本地企业。"],
+    ["Más sectores en la app.", "More sectors in the app.", "Mais setores no app.", "更多行业请在应用内查看。"],
+    ["En la app en beta puedes filtrar el directorio por sector y ubicación.", "In the beta app you can filter the directory by sector and location.", "No app em versão beta, você pode filtrar o diretório por setor e localização.", "在测试版应用中可按行业和位置筛选。"],
+    ["En la app en beta puedes encontrar entidades, consultar sus datos y guardar favoritas.", "In the beta app you can find organizations, view their details and save favorites.", "No app em versão beta, encontre organizações, consulte seus dados e salve suas favoritas.", "在测试版应用中查找机构、查看详情并收藏。"],
+    ["Instala OneBlink para Android y solicita acceso a Pymepedia desde su Centro de apps.", "Install OneBlink for Android and request Pymepedia access from its App Center.", "Instale o OneBlink para Android e solicite acesso à Pymepedia pela Central de apps.", "安装 Android 版 OneBlink，并在应用中心申请访问 Pymepedia。"],
+    ["CumaShop | Comercio local en Cumanayagua (beta)", "CumaShop | Local commerce in Cumanayagua (beta)", "CumaShop | Comércio local em Cumanayagua (beta)", "CumaShop | 库马纳亚瓜本地商业（测试版）"],
+    ["Conoce CumaShop, una app en beta para el comercio local de Cumanayagua, Cienfuegos. Descarga la versión de prueba para Android en Google Play.", "Meet CumaShop, a beta app for local commerce in Cumanayagua, Cienfuegos. Download the Android beta on Google Play.", "Conheça a CumaShop, app em versão beta para o comércio local de Cumanayagua, Cienfuegos. Baixe a versão de teste para Android no Google Play.", "了解面向西恩富戈斯省库马纳亚瓜本地商业的应用 CumaShop，在 Google Play 下载 Android 测试版。"]
+  ].forEach(function (entry) {
+    ["en", "pt", "zh"].forEach(function (locale, index) {
+      translations[locale][entry[0]] = entry[index + 1];
+    });
+  });
+
   function detectLanguage() {
     var stored = '';
     try { stored = localStorage.getItem('ledexsoft-language') || ''; } catch (e) {}
