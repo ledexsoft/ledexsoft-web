@@ -529,6 +529,40 @@
       "sizeBytes": 75838,
       "sha256": "81466dc93aad2364b0d1e70346092efb10b459243b48a5339001c0593050d0fd",
       "revision": "81466dc93aad2364"
+    },
+    {
+      "id": "tmp-guarana-antarctica-original-2l-001",
+      "temporaryId": true,
+      "title": "Guaraná Antarctica Original 2 L",
+      "section": "bebidas",
+      "category": "refrigerantes",
+      "width": 1254,
+      "height": 1254,
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false,
+      "path": "products/bebidas/refrigerantes/tmp-guarana-antarctica-original-2l-001/99faf7ea8377a3d0/tmp-guarana-antarctica-original-2l-001.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 53530,
+      "sha256": "99faf7ea8377a3d0ebe3c828c1bff0467001770f1e17483dcc22a8bf3e5a68e0",
+      "revision": "99faf7ea8377a3d0"
+    },
+    {
+      "id": "tmp-guarana-antarctica-zero-2l-001",
+      "temporaryId": true,
+      "title": "Guaraná Antarctica Zero 2 L",
+      "section": "bebidas",
+      "category": "refrigerantes",
+      "width": 1254,
+      "height": 1254,
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false,
+      "path": "products/bebidas/refrigerantes/tmp-guarana-antarctica-zero-2l-001/1269a2967aa92521/tmp-guarana-antarctica-zero-2l-001.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 65656,
+      "sha256": "1269a2967aa92521276c8480990e771d138034f319380f71eb01834f4e4c30a1",
+      "revision": "1269a2967aa92521"
     }
   ]
 }
