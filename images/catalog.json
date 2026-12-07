@@ -1362,6 +1362,23 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-limonada-tropical-290ml",
+      "temporaryId": true,
+      "title": "Del Valle Limonada Tropical 290 ml",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-limonada-tropical-290ml/81a4ef4c49325b72/cover-br-del-valle-limonada-tropical-290ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 26494,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "81a4ef4c49325b72edb542737b1c42f253fb906a3b1d1db8c4e6f65fde392f0a",
+      "revision": "81a4ef4c49325b72",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
