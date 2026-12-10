@@ -1515,6 +1515,57 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-frut-uva-450ml",
+      "temporaryId": true,
+      "title": "Del Valle Frut Uva 450 ml",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-frut-uva-450ml/9ad98da5a08ed4c2/cover-br-del-valle-frut-uva-450ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 53786,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "9ad98da5a08ed4c218ac1ea1e13572cdbde55c9b45c0f01629adfad2406e377e",
+      "revision": "9ad98da5a08ed4c2",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-frut-frutas-citricas-450ml",
+      "temporaryId": true,
+      "title": "Del Valle Frut Frutas Cítricas 450 ml",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-frut-frutas-citricas-450ml/7f3ac10f2335f8e1/cover-br-del-valle-frut-frutas-citricas-450ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 56654,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "7f3ac10f2335f8e1415127da5129ccaf2fd45b3d02e864a621a3966a9272477d",
+      "revision": "7f3ac10f2335f8e1",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-frut-laranja-450ml",
+      "temporaryId": true,
+      "title": "Del Valle Frut Laranja 450 ml",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-frut-laranja-450ml/f538418910ebbb64/cover-br-del-valle-frut-laranja-450ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 59608,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "f538418910ebbb6412008acd36bc0ecf7de3143cd1f158e16c3fc9af1aff4fd4",
+      "revision": "f538418910ebbb64",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
