@@ -2042,6 +2042,23 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-manga-1l",
+      "temporaryId": true,
+      "title": "Néctar Del Valle Manga 1 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-manga-1l/590b0a1d79c53afb/cover-br-del-valle-manga-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 52012,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "590b0a1d79c53afb5d24a47dc1c9e7a0abf2777b2e2362daef79a26e7eb4c391",
+      "revision": "590b0a1d79c53afb",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
