@@ -2739,6 +2739,23 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-schweppes-citrus-zero-350ml",
+      "temporaryId": true,
+      "title": "Refrigerante Schweppes Citrus Sem Açúcar 350 ml",
+      "section": "bebidas",
+      "category": "refrigerantes",
+      "path": "products/bebidas/refrigerantes/cover-br-schweppes-citrus-zero-350ml/2c75dce8245458c0/cover-br-schweppes-citrus-zero-350ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 66220,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "2c75dce8245458c096e408c4bf3f9686ea39018436971d539298cb90df7d0f16",
+      "revision": "2c75dce8245458c0",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
