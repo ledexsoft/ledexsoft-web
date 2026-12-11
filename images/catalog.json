@@ -2025,6 +2025,23 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-ades-morango-1l",
+      "temporaryId": true,
+      "title": "Bebida de Soja AdeS Morango 1 L",
+      "section": "bebidas",
+      "category": "bebidas-vegetais",
+      "path": "products/bebidas/bebidas-vegetais/cover-br-ades-morango-1l/5798b79f0c46fd5b/cover-br-ades-morango-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 60876,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "5798b79f0c46fd5bbbede6952831aebb9de3cf27aed84312add36f1b3c9cf642",
+      "revision": "5798b79f0c46fd5b",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
