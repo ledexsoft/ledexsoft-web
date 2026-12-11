@@ -1566,6 +1566,40 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-frut-uva-1l",
+      "temporaryId": true,
+      "title": "Del Valle Frut Uva 1 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-frut-uva-1l/79c17b8a97289ef9/cover-br-del-valle-frut-uva-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 40964,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "79c17b8a97289ef9071412448fba141268fa4061d06707d4499b58ae6199b159",
+      "revision": "79c17b8a97289ef9",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-frut-laranja-1l",
+      "temporaryId": true,
+      "title": "Del Valle Frut Laranja 1 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-frut-laranja-1l/4f3c7be0138eb06b/cover-br-del-valle-frut-laranja-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 43830,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "4f3c7be0138eb06b16986f8eb473823fd3eb2f8d8ad8e413d827493c1f62a0dd",
+      "revision": "4f3c7be0138eb06b",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
