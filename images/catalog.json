@@ -2195,6 +2195,40 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-kuat-guarana-350ml",
+      "temporaryId": true,
+      "title": "Refrigerante Guaraná Kuat 350 ml",
+      "section": "bebidas",
+      "category": "refrigerantes",
+      "path": "products/bebidas/refrigerantes/cover-br-kuat-guarana-350ml/7ce7c0cfbfe9e909/cover-br-kuat-guarana-350ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 80644,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "7ce7c0cfbfe9e90952f617fcad7e9b7c1f072f62f5ac0e8660a39820262e3862",
+      "revision": "7ce7c0cfbfe9e909",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-schweppes-citrus-350ml",
+      "temporaryId": true,
+      "title": "Refrigerante Schweppes Citrus 350 ml",
+      "section": "bebidas",
+      "category": "refrigerantes",
+      "path": "products/bebidas/refrigerantes/cover-br-schweppes-citrus-350ml/594f3fd04665aa53/cover-br-schweppes-citrus-350ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 58822,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "594f3fd04665aa530503bfb5344780324c4c7973c686245c0951116559d358af",
+      "revision": "594f3fd04665aa53",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
