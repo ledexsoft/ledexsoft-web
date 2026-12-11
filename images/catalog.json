@@ -1600,6 +1600,57 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-100-laranja-1l",
+      "temporaryId": true,
+      "title": "Suco Del Valle 100% Laranja 1 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-100-laranja-1l/857e830c507b94bd/cover-br-del-valle-100-laranja-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 73534,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "857e830c507b94bd2db46b3968cfaaea7f3ac6a17385170580ce2fc235fad0ac",
+      "revision": "857e830c507b94bd",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-100-maca-1l",
+      "temporaryId": true,
+      "title": "Suco Del Valle 100% Maçã 1 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-100-maca-1l/c4ca45d4f42b8001/cover-br-del-valle-100-maca-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 76792,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "c4ca45d4f42b800113442200f34f98a02f35b9362390c9848f6968d4203d848c",
+      "revision": "c4ca45d4f42b8001",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-del-valle-100-uva-1l",
+      "temporaryId": true,
+      "title": "Suco Del Valle 100% Uva 1 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-del-valle-100-uva-1l/7d74537888330ee4/cover-br-del-valle-100-uva-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 96622,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "7d74537888330ee473f371b20f74c9950c4bff7012c0b4b8ee468923b3b54841",
+      "revision": "7d74537888330ee4",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
