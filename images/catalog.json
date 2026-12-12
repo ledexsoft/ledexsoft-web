@@ -3725,6 +3725,40 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-sprite-original-600ml",
+      "temporaryId": true,
+      "title": "Sprite Sabor Limão Original 600 ml",
+      "section": "bebidas",
+      "category": "refrigerantes",
+      "path": "products/bebidas/refrigerantes/cover-br-sprite-original-600ml/8cce635712d102c9/cover-br-sprite-original-600ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 33934,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "8cce635712d102c9dfb5ee0480392efa151205b6dd9496d933b2034fea9594f5",
+      "revision": "8cce635712d102c9",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-sprite-lemon-fresh-510ml",
+      "temporaryId": true,
+      "title": "Sprite Lemon Fresh Zero Açúcar 510 ml",
+      "section": "bebidas",
+      "category": "refrigerantes",
+      "path": "products/bebidas/refrigerantes/cover-br-sprite-lemon-fresh-510ml/7a0dc220d5de7e95/cover-br-sprite-lemon-fresh-510ml.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 60022,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "7a0dc220d5de7e95f2d0f405612419f4fee81a7cd8245a11b6f9919766237b29",
+      "revision": "7a0dc220d5de7e95",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
