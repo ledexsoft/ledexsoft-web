@@ -3249,6 +3249,23 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-natural-one-uva-maca-1300",
+      "temporaryId": true,
+      "title": "Suco Misto de Uva e Maçã The Natural One 100% 1,3 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-natural-one-uva-maca-1300/8e10c5cb502a2256/cover-br-natural-one-uva-maca-1300.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 59202,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "8e10c5cb502a225678fb26b6ee93deb0901c13689a220bffdd1d772f4b3abac7",
+      "revision": "8e10c5cb502a2256",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
