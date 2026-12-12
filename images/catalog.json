@@ -3878,6 +3878,57 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-font-life-1l",
+      "temporaryId": true,
+      "title": "Água Mineral Font Life Sem Gás 1 L",
+      "section": "bebidas",
+      "category": "aguas",
+      "path": "products/bebidas/aguas/cover-br-font-life-1l/2bcf4a72bf01af80/cover-br-font-life-1l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 65054,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "2bcf4a72bf01af80a447e109f6efbaff468ef12e604064dc6eae00661ba1f50c",
+      "revision": "2bcf4a72bf01af80",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-font-life-15l",
+      "temporaryId": true,
+      "title": "Água Mineral Font Life Sem Gás 1,5 L",
+      "section": "bebidas",
+      "category": "aguas",
+      "path": "products/bebidas/aguas/cover-br-font-life-15l/3c8a3e700c7ec017/cover-br-font-life-15l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 46706,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "3c8a3e700c7ec017f209dc1de66b1509c840640c6e3a593a66e4de7acf1993ae",
+      "revision": "3c8a3e700c7ec017",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-font-life-10l",
+      "temporaryId": true,
+      "title": "Água Mineral Font Life Sem Gás 10 L",
+      "section": "bebidas",
+      "category": "aguas",
+      "path": "products/bebidas/aguas/cover-br-font-life-10l/07df90f366712d46/cover-br-font-life-10l.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 109986,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "07df90f366712d468e80f100a9c0568d5ba8fa2ec88561bf462d4459d277df6e",
+      "revision": "07df90f366712d46",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
