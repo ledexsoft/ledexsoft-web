@@ -2892,6 +2892,40 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-nova-alianca-tinto-1500",
+      "temporaryId": true,
+      "title": "Suco de Uva Tinto Integral Nova Aliança 1,5 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-nova-alianca-tinto-1500/403888353208a7f2/cover-br-nova-alianca-tinto-1500.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 47946,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "403888353208a7f2a0752351b6379ca56aa196ae3c4f2ca7c86b068f2eb00ffa",
+      "revision": "403888353208a7f2",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-precioso-uva-adocada-1500",
+      "temporaryId": true,
+      "title": "Bebida de Uva Adoçada Precioso 1,5 L",
+      "section": "bebidas",
+      "category": "sucos",
+      "path": "products/bebidas/sucos/cover-br-precioso-uva-adocada-1500/1cb664837defeb25/cover-br-precioso-uva-adocada-1500.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 54806,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "1cb664837defeb2551a674e0bef0a0f9296b13786d7974a049b9c305a5f53fc6",
+      "revision": "1cb664837defeb25",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
