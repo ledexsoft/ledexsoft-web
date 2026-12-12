@@ -3300,6 +3300,40 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-tnt-original-nba-473",
+      "temporaryId": true,
+      "title": "Energético TNT Original NBA 473 ml",
+      "section": "bebidas",
+      "category": "energeticos",
+      "path": "products/bebidas/energeticos/cover-br-tnt-original-nba-473/707bc571a68d0523/cover-br-tnt-original-nba-473.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 60256,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "707bc571a68d052394d76ff526509398dd8fe82f1746e600bad429ab3b09531f",
+      "revision": "707bc571a68d0523",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-tnt-juice-mango-summer-473",
+      "temporaryId": true,
+      "title": "Energético TNT Juice Mango Summer 473 ml",
+      "section": "bebidas",
+      "category": "energeticos",
+      "path": "products/bebidas/energeticos/cover-br-tnt-juice-mango-summer-473/e7bd659d641e88a7/cover-br-tnt-juice-mango-summer-473.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 81156,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "e7bd659d641e88a7dd82b4eb54070a5f6af8c27845c0cb052bf126dfe137bfb7",
+      "revision": "e7bd659d641e88a7",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
