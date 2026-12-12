@@ -3266,6 +3266,40 @@
       "generated": true,
       "officialBrandAsset": false,
       "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-tnt-acai-guarana-zero-473",
+      "temporaryId": true,
+      "title": "Energético TNT Açaí com Guaraná Zero Açúcares 473 ml",
+      "section": "bebidas",
+      "category": "energeticos",
+      "path": "products/bebidas/energeticos/cover-br-tnt-acai-guarana-zero-473/94566f969ed30d90/cover-br-tnt-acai-guarana-zero-473.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 70882,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "94566f969ed30d901527bc61ac218006744d4d0b32dc01293801c6e700d878a5",
+      "revision": "94566f969ed30d90",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
+    },
+    {
+      "id": "cover-br-tnt-focus-fantasy-zero-473",
+      "temporaryId": true,
+      "title": "Energético TNT Focus Fantasy Zero Açúcares 473 ml",
+      "section": "bebidas",
+      "category": "energeticos",
+      "path": "products/bebidas/energeticos/cover-br-tnt-focus-fantasy-zero-473/02dd3da3157cc16d/cover-br-tnt-focus-fantasy-zero-473.webp",
+      "mimeType": "image/webp",
+      "sizeBytes": 84854,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "02dd3da3157cc16dce4798bd6b3355d94f252d47b8bd9c682a399f29fa39d022",
+      "revision": "02dd3da3157cc16d",
+      "generated": true,
+      "officialBrandAsset": false,
+      "productIdentityChanged": false
     }
   ]
 }
